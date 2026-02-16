@@ -1,0 +1,8 @@
+{
+  "name": "FocusForge",
+  "description": "A virtual study room designed to improve focus, prevent doomscrolling via tab-switch detection, and allow friends to study together using video calls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
